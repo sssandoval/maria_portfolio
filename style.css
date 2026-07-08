@@ -188,6 +188,7 @@ body {
     border-radius:18px;
     padding:22px 20px;
     background:#fff;
+    user-select: none;
   }
   .stat .num{
     font-family:var(--display);
@@ -217,20 +218,25 @@ body {
     display:grid;
     grid-template-columns:repeat(4, 1fr);
     gap:1px;
-    background:rgba(255,246,239,.18);
-    border:1px solid rgba(255,246,239,.18);
+    background-color:transparent;
+    border:none;
     border-radius:22px;
     overflow:hidden;
     margin-top:10px;
   }
   .service-card{
-    background:var(--ink);
+    margin-right: 3px;
+    background-color: transparent;
+    backdrop-filter: blur(20px);
+    border-radius:22px;
+    border:1.5px solid rgba(255,246,239,.18);
     padding:34px 26px 30px;
     min-height:250px;
     display:flex;
     flex-direction:column;
     justify-content:space-between;
     transition:background .25s ease;
+    user-select: none;
   }
   .service-card:hover{ background:#3a1620; }
   .service-card .star{ color:var(--orange); font-size:20px; }
@@ -368,3 +374,25 @@ body {
     .project-grid{ grid-template-columns:1fr; }
     section{ padding:80px 6vw; }
   }
+
+  .project-card{
+    position: relative;
+    overflow: hidden;
+    border-radius: 22px;
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition: box-shadow .35s ease;
+}
+
+.project-card:hover{
+    box-shadow:
+        0 35px 60px rgba(0,0,0,.18);
+}
+
+.project-body{
+    transform: translateZ(40px);
+}
+
+.project-thumb{
+    transform: translateZ(70px);
+}

@@ -59,3 +59,33 @@ document.getElementById("btnSobre").addEventListener("click", (e) => {
         easing: (t) => 1 - Math.pow(1 - t, 4)
     });
 });
+
+VanillaTilt.init(document.querySelectorAll(".project-card"), {
+    max: 10,
+    speed: 500,
+    perspective: 1500,
+    scale: 1.03,
+    glare: true,
+    "max-glare": 0.18,
+    gyroscope: true
+});
+
+VanillaTilt.init(document.querySelectorAll(".hero-mid"), {
+    max: 10,
+    speed: 600,
+    perspective: 1500,
+    scale: 1.03,
+    glare: true,
+    "max-glare": 0,
+    gyroscope: true
+});
+
+VanillaTilt.init(document.querySelectorAll(".stat"), {
+    max: 10,
+    speed: 600,
+    perspective: 1500,
+    scale: 1.03,
+    glare: true,
+    "max-glare": 0,
+    gyroscope: true
+});
