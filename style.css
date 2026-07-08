@@ -226,8 +226,9 @@ body {
   }
   .service-card{
     margin-right: 3px;
-    background-color: transparent;
-    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
     border-radius:22px;
     border:1.5px solid rgba(255,246,239,.18);
     padding:34px 26px 30px;
@@ -238,8 +239,7 @@ body {
     transition:background .25s ease;
     user-select: none;
   }
-  .service-card:hover{ background:#3a1620; }
-  .service-card .star{ color:var(--orange); font-size:20px; }
+  .service-card:hover{ background: var(--ink); }
   .service-card h3{
     font-family:var(--display);
     font-weight:400;
